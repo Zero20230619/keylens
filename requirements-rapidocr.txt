@@ -1,0 +1,3 @@
+# Optional: prefer RapidOCR when available.  ONNX Runtime wheels may lag behind
+# the newest CPython releases; Windows OCR remains the zero-install default.
+rapidocr_onnxruntime>=1.4

@@ -1,0 +1,5 @@
+PySide6-Essentials>=6.10,<7
+comtypes>=1.4
+Pillow>=11
+numpy>=2.0
+opencv-python-headless>=4.8,<6
